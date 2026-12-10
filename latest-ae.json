@@ -1,5 +1,5 @@
 {
-  "version": "1.0.34",
-  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.34/Taraza_1.0.34_x64-setup.exe",
-  "notes": "Taraza 1.0.34: recurring contract invoices and renewals, the contract statement as a password-protected PDF, contracts in a foreign currency, customer advances no longer translated, and small fixes."
+  "version": "1.0.36",
+  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.36/Taraza_1.0.36_x64-setup.exe",
+  "notes": "Taraza 1.0.36: e-invoicing preparation, Arabic and French screens, Arabic labels on tax invoices, a personal book, and fixes (bank statement decimals, licence re-entry, search, first sign-in)"
 }
