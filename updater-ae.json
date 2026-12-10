@@ -1,11 +1,11 @@
 {
-  "version": "1.0.34",
-  "notes": "Taraza 1.0.34: recurring contract invoices and renewals, the contract statement as a password-protected PDF, contracts in a foreign currency, customer advances no longer translated, and small fixes.",
-  "pub_date": "2026-11-26T05:30:25.650Z",
+  "version": "1.0.36",
+  "notes": "Taraza 1.0.36: e-invoicing preparation, Arabic and French screens, Arabic labels on tax invoices, a personal book, and fixes (bank statement decimals, licence re-entry, search, first sign-in)",
+  "pub_date": "2026-12-10T18:21:01.825Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVVnSlZ6bTJXR0pJYUxhMUVyRzlBSnd6MHFwekYwTFpzVXNiaWlrR0l2U0E1eFp6a1c2MnFrVW9wWTVhVGZyR1g5NVJrS0J4N1pvbUNFWm1BWUNpWUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjcxMzI1CWZpbGU6VGFyYXphXzEuMC4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM0CmhtK09oNDNyWElYdmpmWDJQNFFQbHJVT2VDVWFNR3hIUEJjblRKZXYxc2FSRlFmcjNLckVFa3hueUdqR1hkNDF2Zyt3RitQYzZGTDZ1eHVZWWtEU0NBPT0K",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.34/Taraza_1.0.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeWIwVVo5aFl0a25tYjVVOWJSOWxtaEVqVm83OXNNaVVqRWgzU1J2SWtROC83eFl3MXJWczBaQ2F1SFFlRVB3K3Q3enVuelRzTXJ5QlJoYUcvbER5YUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI3MTYwCWZpbGU6VGFyYXphXzEuMC4zNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM2CmtVUWhMaEVUMXlJT1RYOTJKZVM3S0Q2OUg5TGZROXkxaGZSTjE5RXJISXdvZytEZnRzZXZvU05RM0wvTEF5eFJKR0RpRnZ3NytwMkJIOG4yNXBhckRRPT0K",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.36/Taraza_1.0.36_x64-setup.exe"
     }
   }
 }
