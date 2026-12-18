@@ -1,11 +1,11 @@
 {
-  "version": "1.0.36",
-  "notes": "Taraza 1.0.36: e-invoicing preparation, Arabic and French screens, Arabic labels on tax invoices, a personal book, and fixes (bank statement decimals, licence re-entry, search, first sign-in)",
-  "pub_date": "2026-12-10T18:21:01.825Z",
+  "version": "1.0.37",
+  "notes": "Taraza Dubai 1.0.37: one person, one detail account. When adding a customer, supplier or sales rep, create a new detail account or pick an existing one; nothing is linked by name any more. Unpicked text in vouchers, treasury and cheques is never saved as 'no detail account'. Every detail account change is recorded in the audit log with the user.",
+  "pub_date": "2026-12-18T08:11:30.445Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeWIwVVo5aFl0a25tYjVVOWJSOWxtaEVqVm83OXNNaVVqRWgzU1J2SWtROC83eFl3MXJWczBaQ2F1SFFlRVB3K3Q3enVuelRzTXJ5QlJoYUcvbER5YUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI3MTYwCWZpbGU6VGFyYXphXzEuMC4zNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM2CmtVUWhMaEVUMXlJT1RYOTJKZVM3S0Q2OUg5TGZROXkxaGZSTjE5RXJISXdvZytEZnRzZXZvU05RM0wvTEF5eFJKR0RpRnZ3NytwMkJIOG4yNXBhckRRPT0K",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.36/Taraza_1.0.36_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVU3SVRSZHQ4NnJqUVIrblJHbGgvN0h5dkJHaFFyUTREU3hkQUwxTEhLYXVBNHlpZ00rZm9HSUI1TDBaZllScjRHNzV4SDBOMlF3WUYyamhRRnpWK0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTc2NTI4CWZpbGU6VGFyYXphXzEuMC4zN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM3CktRdmwxRDdTN2FaSkFNY1NSb2oyZ1duL291Qi9oM08yVzZYVVNKZFE1VndjMFFOMGF3VjlBOTRRUmNMRUhrT01FaDZyUFNrZUlDNmJMWlEyWlVQOUNBPT0K",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.37/Taraza_1.0.37_x64-setup.exe"
     }
   }
 }
