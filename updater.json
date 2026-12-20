@@ -1,11 +1,11 @@
 {
-  "version": "0.2.10",
-  "notes": "رفع خطای ذخیره‌نشدن پشتیبان خودکار روی سیستم‌هایی که قابلیت امنیتی Controlled Folder Access ویندوز روشن است. پوشهٔ پیش‌فرض پشتیبان حالا پوشهٔ Taraza Backups در پوشهٔ کاربر است.",
-  "pub_date": "2026-11-02T11:18:15.637Z",
+  "version": "1.0.38",
+  "notes": "ترازا ۱.۰.۳۸: یک شخص، یک حساب تفصیلی؛ حساب هر سند طرف حساب ثابت می‌ماند؛ گیرندهٔ چک صیادی فقط با نام قانونی؛ حقوق، بیمه و تاریخ‌ها؛ دریافت، پرداخت و چک ارزی و تسعیر موقت؛ کار هم‌زمان چند پنجره. پیش از به‌روزرسانی از همهٔ شرکت‌ها پشتیبان بگیرید.",
+  "pub_date": "2026-12-20T16:20:47.171Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVFIYllBN2h0QU9QRWNFeWNlVVJrS2svRWtnRmFVQ3B4SGIrc2g1dUJnZ2hXeGlOK0VRK2R0bW5MMldybENZZk1QNTI5V3dlSzRTRFpRMFE0UXVEZFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNjE4NDY1CWZpbGU6VGFyYXphXzAuMi4xMF94NjQtc2V0dXAuZXhlClZsb1dOVjRNK3JyR21ZNDdpN3A4dDRNSkpQWFhTRmZHa3VvK3d6cHl4RTFjZDQrZW5lQXBkM2lON3U5dzRkZmUxMVkxN0E4NXlmRU5CajNCajl3TER3PT0K",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/v0.2.10/Taraza_0.2.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeWMwbXlJMU5VV3gvRFZkYlNoS0o3OEhqOVdjS3dVMitZUVRZVklJNnpaSzFDV1dQeTR5WDMvb2hCK2pzYmRkK3c1V3hPdk9HejN0bk5hTHE0bitiS3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgzOTQzCWZpbGU6VGFyYXphIFBlcnNpYW5fMS4wLjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuMzgKMFdDajZTWjhGSFdnSzdRVlI5TWV6Yjd6N1VmbWdkT0xic3lnMGpjRXAybVdrdTYybStLTlVhQXFmU3RNUWhxSHZnQ21tVFI5S0xpNUljUjQwT0pWQkE9PQo=",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/v1.0.38/Taraza-Persian_1.0.38_x64-setup.exe"
     }
   }
 }
