@@ -1,5 +1,5 @@
 {
-  "version": "0.2.10",
-  "url": "https://github.com/Emarintel/taraza-releases/releases/download/v0.2.10/Taraza_0.2.10_x64-setup.exe",
-  "notes": "رفع خطای ذخیره‌نشدن پشتیبان خودکار روی سیستم‌هایی که قابلیت امنیتی Controlled Folder Access ویندوز روشن است. پوشهٔ پیش‌فرض پشتیبان حالا پوشهٔ Taraza Backups در پوشهٔ کاربر است."
+  "version": "1.0.38",
+  "url": "https://github.com/Emarintel/taraza-releases/releases/download/v1.0.38/Taraza-Persian_1.0.38_x64-setup.exe",
+  "notes": "ترازا ۱.۰.۳۸: یک شخص، یک حساب تفصیلی؛ حساب هر سند طرف حساب ثابت می‌ماند؛ گیرندهٔ چک صیادی فقط با نام قانونی؛ حقوق، بیمه و تاریخ‌ها؛ دریافت، پرداخت و چک ارزی و تسعیر موقت؛ کار هم‌زمان چند پنجره. پیش از به‌روزرسانی از همهٔ شرکت‌ها پشتیبان بگیرید."
 }
