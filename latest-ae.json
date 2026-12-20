@@ -1,5 +1,5 @@
 {
-  "version": "1.0.37",
-  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.37/Taraza_1.0.37_x64-setup.exe",
-  "notes": "Taraza Dubai 1.0.37: one person, one detail account. When adding a customer, supplier or sales rep, create a new detail account or pick an existing one; nothing is linked by name any more. Unpicked text in vouchers, treasury and cheques is never saved as 'no detail account'. Every detail account change is recorded in the audit log with the user."
+  "version": "1.0.38",
+  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.38/Taraza_1.0.38_x64-setup.exe",
+  "notes": "Taraza 1.0.38: one person, one detail account (floating detail); each document keeps the party account it was posted on; foreign-currency receipts, payments and cheques; safe work from several windows; temporary FX translation; fixes. Take a backup before updating."
 }
