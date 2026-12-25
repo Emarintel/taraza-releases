@@ -1,11 +1,11 @@
 {
-  "version": "1.0.38",
-  "notes": "Taraza 1.0.38: one person, one detail account (floating detail); each document keeps the party account it was posted on; foreign-currency receipts, payments and cheques; safe work from several windows; temporary FX translation; fixes. Take a backup before updating.",
-  "pub_date": "2026-12-20T16:02:26.960Z",
+  "version": "1.0.39",
+  "notes": "Taraza 1.0.39: approved vouchers, contract receipts and supplier contracts, parties defined once, and bank selection in vouchers",
+  "pub_date": "2026-12-25T02:27:53.135Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeWJiK1pQeTcrSzQvTjFGNXJFakpWWHlCNVVwN2tHbnZXUDVpV21zaVk5OEZvUmVCSEUyS2ZuOUd4RXNLc2RPRUdoZzc1Umh1QWlIcTgwdk8vWkdXMndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzgyOTAwCWZpbGU6VGFyYXphXzEuMC4zOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM4CmFIQnYvTjgwS0VOYjJVazNxTDdZZks4WC9rRWJjYldRL2dDeVJHdUJrZmd1d0JvY21YVEhjMmpTYVBLbEk0K214Vk9yd0Q3QlF0bUxNd1B0NGtUc0R3PT0K",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.38/Taraza_1.0.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVpYZkRtU2g5Z0w1VG1SWXlSRGVrQlBaZ0hXR2p6NnZPK3A1T0QyY2U2K0l3dVp6c3dUajNBcHR3Vkk0S1RkdHhzUU1ROHV2Q3lyMVZOdVhMTm5Vc3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY2MDc5CWZpbGU6VGFyYXphXzEuMC4zOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM5Cm1udnY1MDFaS1ZqK3RlUmwwSnJ5aThhZ292RWNTWXRndFlzeXVubjlPZnN4NG5KLzBnUjFxK2U4bHM3bnhiYkxBdWFCZXlBWVV2empVbGhoc3pkbEFnPT0K",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.39/Taraza_1.0.39_x64-setup.exe"
     }
   }
 }
