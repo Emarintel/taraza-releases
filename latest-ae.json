@@ -1,5 +1,5 @@
 {
-  "version": "1.0.38",
-  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.38/Taraza_1.0.38_x64-setup.exe",
-  "notes": "Taraza 1.0.38: one person, one detail account (floating detail); each document keeps the party account it was posted on; foreign-currency receipts, payments and cheques; safe work from several windows; temporary FX translation; fixes. Take a backup before updating."
+  "version": "1.0.39",
+  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.39/Taraza_1.0.39_x64-setup.exe",
+  "notes": "Taraza 1.0.39: approved vouchers, contract receipts and supplier contracts, parties defined once, and bank selection in vouchers"
 }
