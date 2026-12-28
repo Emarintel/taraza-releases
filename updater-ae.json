@@ -1,11 +1,11 @@
 {
-  "version": "1.0.41",
-  "notes": "Taraza 1.0.41: cheques for every contract receipt, cost centre and contract on cheques, and a fix for bank charges on bounced cheques. Back up every company before updating.",
-  "pub_date": "2026-12-27T18:01:58.007Z",
+  "version": "1.0.42",
+  "notes": "Taraza 1.0.42: a separate ledger account for each bank, cash box and petty cash fund, and a notice for banks that already share one. Back up every company before updating.",
+  "pub_date": "2026-12-28T05:53:55.942Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVdGKzNBYnpTT2FXYmZ5T0w2THlNM01TK0s0cXpiL1pjSVNGOTBaUm1odjg0QXJ5bXFwUVB5VGdjOGhqQTFqNnJXQ2ljSFVBcmM1VWhxTjdkSE1OblF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk0NzkyCWZpbGU6VGFyYXphXzEuMC40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQxCk50NTZtSVdPcFY4dVA3TUJDaG9tYzdXM0JJS1VVRjAreDk3V2JDeFhrcFJOZEtZOTArOUwvSklNMExSeGJHSnhvYS9MSTlNNXYvR1R4TzNVQzlEOEJ3PT0K",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.41/Taraza_1.0.41_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVZweWsvNG14elZBdGFpNjBKdzBKTnJiZUNKOENjbVl2OVE3QmdXdUw3aTBudWtLOTBsdUFrY1RjRUF3TUpMbTRhRXRLTVFrZ3RGNWRLNjVpR1k1cWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM3NTYwCWZpbGU6VGFyYXphXzEuMC40Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQyClNBckJLWmFkL045TFBYeGVyMEQ5ZXAyM1R6SFlUbkNGNlM3QUVJYURMdU03SHhpblVMRGxNc0NzZVMwMXh6a0hKUTNiWEdYV1o5ejJsVGVESEpjQURnPT0K",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.42/Taraza_1.0.42_x64-setup.exe"
     }
   }
 }
