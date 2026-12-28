@@ -1,11 +1,11 @@
 {
-  "version": "1.0.41",
-  "notes": "ترازا ۱.۰.۴۱: چک برای همهٔ دریافت‌های قرارداد، مرکز هزینه و قرارداد روی چک، کنترل اظهارنامهٔ ارزش افزوده، و مهلت ۳۰ روزهٔ برگشتی و اصلاحی مودیان. پیش از به‌روزرسانی از همهٔ شرکت‌ها پشتیبان بگیرید.",
-  "pub_date": "2026-12-27T15:53:39.943Z",
+  "version": "1.0.42",
+  "notes": "ترازا ۱.۰.۴۲: حساب جداگانه برای هر بانک، صندوق و تنخواه، و هشدار برای بانک‌هایی که حساب مشترک دارند. پیش از به‌روزرسانی از همهٔ شرکت‌ها پشتیبان بگیرید.",
+  "pub_date": "2026-12-28T05:47:15.774Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeWIyQXN3bGhWRU9nY1o3ckJrUytJOXpKWVFFMzQ1UFNSSXBWVEFjUGFNVHVzL2hxVTNQVW4zTFVIUy95TE16d2lmVkhLL1Qvd3RGTUhWRi9ZQjRlK0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzg3MTE5CWZpbGU6VGFyYXphIFBlcnNpYW5fMS4wLjQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNDEKVjJRajlJSnQrMXUwekV5elFyMWFScTJCTy8yc3hTZm5ybXFDOUhGNmM1Tjk2eE5ZTmU3R0JycnR3amt1Wis0V21CWndLbTlYMTI2Y3BlejFVdDdQQUE9PQo=",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/v1.0.41/Taraza-Persian_1.0.41_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVhBdDQzRmQzbHpITFJQeDdNVVlNbzJwK2VXMXFVQk02bWgxM1lEV1lkM29XcWxqbjkyUFpNajdrTDB5NHlubXVQejludGg3eWU2V2FpdHVFdnFkT0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM3MTU1CWZpbGU6VGFyYXphIFBlcnNpYW5fMS4wLjQyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNDIKRkh1bmpiZzhaVDZQY2tITHFyd0xrMmFlaW5FZWlWTUo3TGtrSHJLcmt2WU8xbnBKbGoycnprcE5hSm5QNUhFUkJLdTZ4L3pFZmpVcmczczMySU41QkE9PQo=",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/v1.0.42/Taraza-Persian_1.0.42_x64-setup.exe"
     }
   }
 }
