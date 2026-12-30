@@ -1,11 +1,11 @@
 {
-  "version": "1.0.42",
-  "notes": "Taraza 1.0.42: a separate ledger account for each bank, cash box and petty cash fund, and a notice for banks that already share one. Back up every company before updating.",
-  "pub_date": "2026-12-28T05:53:55.942Z",
+  "version": "1.0.43",
+  "notes": "Draft cheques, lost cheques and correcting a wrong cheque entry. Back up every company before updating.",
+  "pub_date": "2026-12-30T05:49:50.108Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVZweWsvNG14elZBdGFpNjBKdzBKTnJiZUNKOENjbVl2OVE3QmdXdUw3aTBudWtLOTBsdUFrY1RjRUF3TUpMbTRhRXRLTVFrZ3RGNWRLNjVpR1k1cWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM3NTYwCWZpbGU6VGFyYXphXzEuMC40Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQyClNBckJLWmFkL045TFBYeGVyMEQ5ZXAyM1R6SFlUbkNGNlM3QUVJYURMdU03SHhpblVMRGxNc0NzZVMwMXh6a0hKUTNiWEdYV1o5ejJsVGVESEpjQURnPT0K",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.42/Taraza_1.0.42_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVIvbkhIWVhzVjFxV1c3MG41dWVOL2VVZmZnL21IRUlZRnYydjRvcnNUcUZOdmd4MzJxSkYzcmFIUmFMb1J1d0JPTlRUbUlGUkx4OFpwcUR3WEptZEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEwMDU0CWZpbGU6VGFyYXphXzEuMC40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQzCitOVGN2Zlp4SDZLOGovUE9YK05objVqZnVZYVZSMmdIb3hRejFRNEx4REVmd1BMNjJ1TGRyTUpwbHdNeFJuODdNZGZTTnkrUmo0bTFmQW5tVE91ZUFnPT0K",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.43/Taraza_1.0.43_x64-setup.exe"
     }
   }
 }
