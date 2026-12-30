@@ -1,5 +1,5 @@
 {
-  "version": "1.0.42",
-  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.42/Taraza_1.0.42_x64-setup.exe",
-  "notes": "Taraza 1.0.42: a separate ledger account for each bank, cash box and petty cash fund, and a notice for banks that already share one. Back up every company before updating."
+  "version": "1.0.43",
+  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.43/Taraza_1.0.43_x64-setup.exe",
+  "notes": "Draft cheques, lost cheques and correcting a wrong cheque entry. Back up every company before updating."
 }
