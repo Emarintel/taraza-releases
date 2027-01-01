@@ -1,5 +1,5 @@
 {
-  "version": "1.0.43",
-  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.43/Taraza_1.0.43_x64-setup.exe",
-  "notes": "Draft cheques, lost cheques and correcting a wrong cheque entry. Back up every company before updating."
+  "version": "1.0.44",
+  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.44/Taraza_1.0.44_x64-setup.exe",
+  "notes": "Place of sale on every invoice, one letterhead with page numbers, backup on closing, serial numbers on purchase returns and lost cheques. Back up every company before updating."
 }
