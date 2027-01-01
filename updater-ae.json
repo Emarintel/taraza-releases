@@ -1,11 +1,11 @@
 {
-  "version": "1.0.43",
-  "notes": "Draft cheques, lost cheques and correcting a wrong cheque entry. Back up every company before updating.",
-  "pub_date": "2026-12-30T05:49:50.108Z",
+  "version": "1.0.44",
+  "notes": "Place of sale on every invoice, one letterhead with page numbers, backup on closing, serial numbers on purchase returns and lost cheques. Back up every company before updating.",
+  "pub_date": "2027-01-01T16:03:30.453Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVIvbkhIWVhzVjFxV1c3MG41dWVOL2VVZmZnL21IRUlZRnYydjRvcnNUcUZOdmd4MzJxSkYzcmFIUmFMb1J1d0JPTlRUbUlGUkx4OFpwcUR3WEptZEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjEwMDU0CWZpbGU6VGFyYXphXzEuMC40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQzCitOVGN2Zlp4SDZLOGovUE9YK05objVqZnVZYVZSMmdIb3hRejFRNEx4REVmd1BMNjJ1TGRyTUpwbHdNeFJuODdNZGZTTnkrUmo0bTFmQW5tVE91ZUFnPT0K",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.43/Taraza_1.0.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeWJsc1NXbE0vVng4TEZYNGx1UDhmZVh0eDJZT1ZZNThsMDh1bkJ1WEYwLzhIVjRJalpUeWQ0enlhQjlscGh2dGlPNWk3ajcxcVVObnRqWFdYR2RrOUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE5Njc1CWZpbGU6VGFyYXphXzEuMC40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ0CnFjQkNmRXZIckJUalhVYnAwUS9OU1JjNHFWUTRaby92M2hMeWx2Z01Dc0VSWHVRNnBRMHROSVdqVHNkeVRnKzdQK2pQSXlYaGZYNm44allhL1NoM0NnPT0K",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.44/Taraza_1.0.44_x64-setup.exe"
     }
   }
 }
