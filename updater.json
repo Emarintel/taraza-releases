@@ -1,11 +1,11 @@
 {
-  "version": "1.0.43",
-  "notes": "چک موقت و بازگرداندن آن، چک مفقودی، اصلاح ثبت اشتباه چک و اظهارنامهٔ قراردادهای تأمین‌کننده. پیش از به‌روزرسانی از همهٔ شرکت‌ها پشتیبان بگیرید.",
-  "pub_date": "2026-12-30T05:41:46.582Z",
+  "version": "1.0.44",
+  "notes": "صورت‌های مالی کامل، سربرگ یکسان با شمارهٔ صفحه، پشتیبان هنگام خروج، شماره سریال در برگشت خرید و بستن پروندهٔ چک مفقود. پیش از به‌روزرسانی از همهٔ شرکت‌ها پشتیبان بگیرید.",
+  "pub_date": "2027-01-01T15:55:17.667Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVJ3NVJPTnlUbjhZeWZ0eDNWK3QyYWt3K2xSMGswa2Q4UkQvSDNrV3RQVnhyc2FUa0F0dHFSSXZlSFdjNFhsNVFJc09wV3V5WHhhNGM5aHU3UXg4RmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA5NjA1CWZpbGU6VGFyYXphIFBlcnNpYW5fMS4wLjQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNDMKdXVhY0lDNDFhWVFCb1Z5ZHJzd2xtTFo5ODhndTluQXY3eS95YnlCTC9ab1VpQkt3bXd5UlQ2YzFrbCtPQ2lLU2J2VTczeW1OZkVGaUMram1kN29TQUE9PQo=",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/v1.0.43/Taraza-Persian_1.0.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVU5NGs4RGdnUUJhUys4WHpsdm8yNHNndVV5TTZFY3FFR0EyZURTY1llN1kyMjVGSmpCd0pKdVZWOENYQmtCa1lnNWxmbjg4RUFxSS9uSnl4R0pjeUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE5MjA3CWZpbGU6VGFyYXphIFBlcnNpYW5fMS4wLjQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNDQKWTdCS0lZbHNWaEtlNnhycTlZenVTK29JL0hyVlc5TlFGOUEwNlNBMnZxaWRvbEhmNVlYbGxjZ3VCVDZTRWMzSHA2Zjk4VUFtREd2dEplaVlpeTJPQ2c9PQo=",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/v1.0.44/Taraza-Persian_1.0.44_x64-setup.exe"
     }
   }
 }
