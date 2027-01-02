@@ -1,11 +1,11 @@
 {
-  "version": "1.0.44",
-  "notes": "Place of sale on every invoice, one letterhead with page numbers, backup on closing, serial numbers on purchase returns and lost cheques. Back up every company before updating.",
-  "pub_date": "2027-01-01T16:03:30.453Z",
+  "version": "1.0.45",
+  "notes": "Fees without VAT beside a contract's work, credit notes in parts, and a recovery page for a lost main file. Back up every company before you update.",
+  "pub_date": "2027-01-02T11:10:13.973Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeWJsc1NXbE0vVng4TEZYNGx1UDhmZVh0eDJZT1ZZNThsMDh1bkJ1WEYwLzhIVjRJalpUeWQ0enlhQjlscGh2dGlPNWk3ajcxcVVObnRqWFdYR2RrOUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE5Njc1CWZpbGU6VGFyYXphXzEuMC40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ0CnFjQkNmRXZIckJUalhVYnAwUS9OU1JjNHFWUTRaby92M2hMeWx2Z01Dc0VSWHVRNnBRMHROSVdqVHNkeVRnKzdQK2pQSXlYaGZYNm44allhL1NoM0NnPT0K",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.44/Taraza_1.0.44_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeWU3NWpEdEgzRjl3OGwyUm1XZE1HbFEySnRSUmlUNXFnN0lGdkFFUHRxZlh0RWlncktqUW9ncnpiRGNGQ2ZjNDNBUFBxQUgzb2k5TnRFNG9zaVNqNGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg4NDgyCWZpbGU6VGFyYXphXzEuMC40NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ1CjZRUmxSOUptRmp2Y05qRm92S2g1NDdwaTZVOW1uSXAzQWJRYjArdUdqMWpCY1hsd0haYmdqbnFlSjZ1YmViTE0wd1JDeGYxN0x2WlBuWTdZRnI2VkR3PT0K",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.45/Taraza_1.0.45_x64-setup.exe"
     }
   }
 }
