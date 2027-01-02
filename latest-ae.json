@@ -1,5 +1,5 @@
 {
-  "version": "1.0.44",
-  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.44/Taraza_1.0.44_x64-setup.exe",
-  "notes": "Place of sale on every invoice, one letterhead with page numbers, backup on closing, serial numbers on purchase returns and lost cheques. Back up every company before updating."
+  "version": "1.0.45",
+  "url": "https://github.com/Emarintel/taraza-releases/releases/download/ae-v1.0.45/Taraza_1.0.45_x64-setup.exe",
+  "notes": "Fees without VAT beside a contract's work, credit notes in parts, and a recovery page for a lost main file. Back up every company before you update."
 }
