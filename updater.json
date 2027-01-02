@@ -1,11 +1,11 @@
 {
-  "version": "1.0.44",
-  "notes": "صورت‌های مالی کامل، سربرگ یکسان با شمارهٔ صفحه، پشتیبان هنگام خروج، شماره سریال در برگشت خرید و بستن پروندهٔ چک مفقود. پیش از به‌روزرسانی از همهٔ شرکت‌ها پشتیبان بگیرید.",
-  "pub_date": "2027-01-01T15:55:17.667Z",
+  "version": "1.0.45",
+  "notes": "برگشت چندمرحله‌ای فاکتور قرارداد، صفحهٔ بازیابی فایل اصلی گم‌شده و رفع اشکال. پیش از به‌روزرسانی از همهٔ شرکت‌ها پشتیبان بگیرید.",
+  "pub_date": "2027-01-02T11:04:27.520Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVU5NGs4RGdnUUJhUys4WHpsdm8yNHNndVV5TTZFY3FFR0EyZURTY1llN1kyMjVGSmpCd0pKdVZWOENYQmtCa1lnNWxmbjg4RUFxSS9uSnl4R0pjeUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODE5MjA3CWZpbGU6VGFyYXphIFBlcnNpYW5fMS4wLjQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNDQKWTdCS0lZbHNWaEtlNnhycTlZenVTK29JL0hyVlc5TlFGOUEwNlNBMnZxaWRvbEhmNVlYbGxjZ3VCVDZTRWMzSHA2Zjk4VUFtREd2dEplaVlpeTJPQ2c9PQo=",
-      "url": "https://github.com/Emarintel/taraza-releases/releases/download/v1.0.44/Taraza-Persian_1.0.44_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeTVkWVhyYWhVeVp1L0hzK3BZRXArNmFVY1lxRWgrVUQzODFJa3U0SXBpTHdqK3ZtZHMrR29KaENaSWZZbTRBWk4rWFYwS3FMRmF1bEFYVTEvbVRzQXBsQUovYUM3Z3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODg4MTU5CWZpbGU6VGFyYXphIFBlcnNpYW5fMS4wLjQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNDUKaWpYdUZtcUFqcjYrR2JxRi91MHhUUVlTT0hqRUhidE9kYVQ1T3VjdjJQWS9hcU9xdXlaYW1qbWoyUHZKWUxxdllrL00zUnhRak5jWGZWT3dKZjZHRGc9PQo=",
+      "url": "https://github.com/Emarintel/taraza-releases/releases/download/v1.0.45/Taraza-Persian_1.0.45_x64-setup.exe"
     }
   }
 }
